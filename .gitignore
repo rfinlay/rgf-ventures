@@ -1,4 +1,18 @@
+# --- PUBLIC SITE REPO: website files only (index.html, assets/) ---
+# Client / engagement material lives in the PRIVATE repo rfinlay/rgf-client-files
+# (local checkout: projects/imaging-pitch). Never add it here.
+imaging-center-pitch/
+luis-radiology/
+cyber-brief/
+private/
 deal-analysis/
+RUNBOOK-*.md
+*.docx
+*.pdf
+*.pptx
+*.xlsx
 *.mp3
 *.wav
+*.mp4
 .neo/
+.research/
